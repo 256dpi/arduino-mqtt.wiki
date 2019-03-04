@@ -13,7 +13,7 @@ Furthermore, device could be wake up if ethernet traffic is detected. Ethernet s
 
 For testing purpose, every minute, a packet will be publish to test/period topic. If you want to test ethernet interruption, you could publish any message through test/receive topic.
 
-by Jose Manuel Perez, https://github.com/jmpmscorp
+by [Jose Manuel Perez](https://github.com/jmpmscorp)
 
 ```c++
 #include <Ethernet.h>
