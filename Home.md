@@ -1,4 +1,4 @@
-# Welcome to the arduino-mqtt wiki!
+Welcome to the arduino-mqtt wiki!
 
 This is an open place for everyone to share examples, learnings and other knowledge gathered while using arduino-mqtt for projects.
 
