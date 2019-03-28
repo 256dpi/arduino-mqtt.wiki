@@ -58,11 +58,11 @@
 #define debugSerial Serial1
 
 const char * pin      = "";
-const char * apn      = "orangeworld";
+const char * apn      = "";
 const char * login    = "";
 const char * password = "";
 
-const char * mqttBrokerAddress = "antaresserver.ddns.net";
+const char * mqttBrokerAddress = "brokerurl";
 const char * mqttClientId = "mkrgsm1400";
 const char * mqttUsername = "";
 const char * mqttPassword = "";
