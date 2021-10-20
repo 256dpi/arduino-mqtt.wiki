@@ -8,3 +8,4 @@ This is an open place for everyone to share examples, learnings and other knowle
 
 - [Deep Sleep with Arduino UNO, Ethernet Shield W5100 & DS1307 RTC](https://github.com/256dpi/arduino-mqtt/wiki/Deep-Sleep-with-Arduino-UNO,-Ethernet-Shield-W5100-&-DS1307-RTC)
 - [Deep Sleep with Arduino MKRGSM1400](https://github.com/256dpi/arduino-mqtt/wiki/Deep-Sleep-with-Arduino-MKRGSM1400)
+- [MQTT User/Password example](https://github.com/256dpi/arduino-mqtt/wiki/MQTT-User-Password-example)
