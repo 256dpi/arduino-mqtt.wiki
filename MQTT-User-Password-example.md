@@ -1,6 +1,6 @@
 This is an example code which was tested on an ESP32, which connects to a MQTT-Broker with user and password.
 
-```
+```cpp
 #include <WiFi.h>
 #include <MQTT.h>
 
